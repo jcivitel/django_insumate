@@ -15,7 +15,7 @@ djangorestframework==3.18.3
 idna==3.20
 mypy-extensions==1.2.0
 mysqlclient==2.3.2
-packaging==26.3
+packaging==26.4
 pathspec==1.1.1
 pillow==13.0.0
 platformdirs==4.14.8
