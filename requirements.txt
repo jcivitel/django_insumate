@@ -21,7 +21,7 @@ pillow==13.0.0
 platformdirs==4.14.8
 python-decouple==3.8
 pyzbar==0.1.9
-redis==8.1.0
+redis==8.2.0
 requests==2.34.2
 sentry-sdk==3.0.1
 sqlparse==0.6.1
