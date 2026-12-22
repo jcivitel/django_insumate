@@ -26,6 +26,6 @@ requests==2.34.2
 sentry-sdk==3.1.0
 sqlparse==0.6.1
 tzdata==2026.6
-urllib3==2.8.0
+urllib3==2.8.1
 uwsgi==2.0.31
 whitenoise==6.12.0
